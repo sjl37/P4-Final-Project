@@ -1,0 +1,24 @@
+/* DEVELOPER: Sean Lee, IS117-001, Fall 2026 */
+:root{--navy:#1d3349;--teal:#0f7c8a;--mint:#d9f0ee;--soft:#eef3f6}
+body{color:#1d2b38;background:#fff;font-size:1rem}
+.site-header{background:var(--soft);border-bottom:1px solid #c9d6de}
+.logo-box{width:46px;height:46px;border:2px solid var(--teal);border-radius:8px;background:#fff;color:var(--teal);font-weight:700;font-size:1.5rem;display:flex;align-items:center;justify-content:center;margin-right:14px}
+.brand-name{font-size:1.5rem;font-weight:700;color:var(--navy)}.brand-tag{font-size:.9rem;color:#4b5d6b}
+.badge-res{color:var(--teal);font-weight:700;font-size:.8rem}
+.main-nav{background:var(--navy)}.main-nav .nav-link{color:#fff;padding:.8rem 1rem}
+.main-nav .nav-link.active{background:var(--teal);border-radius:6px}
+.dropdown-item.active,.dropdown-item:active{background:var(--teal)}
+.hero{background:#fff}.hero .row{background:var(--soft);border:1px solid #c9d6de;border-radius:16px;padding:1.5rem 1rem;margin:0}
+.subnav{background:#eef3f6;border-bottom:1px solid #c9d6de}.subnav a{color:var(--teal);text-decoration:none;font-size:.95rem}.subnav a:hover{text-decoration:underline}.subnav-label{color:var(--navy);font-size:.85rem}.subnav-divider{width:1px;height:22px;background:#9fb1bd}
+.feature-thumb{width:96px;height:96px;flex-shrink:0;object-fit:cover;border-radius:10px;border:1px solid #c9d6de}.float-img{width:180px;height:180px;object-fit:cover}.aside-img{width:100%;aspect-ratio:4/3;object-fit:cover;object-position:center 30%}.rutgers-logo{max-width:220px;height:auto}.rule{border-top:3px solid var(--mint);opacity:1}.chip{background:var(--mint);color:var(--teal);font-weight:700;font-size:.8rem;padding:.3rem .7rem;border-radius:6px}
+.btn-teal{background:var(--teal);color:#fff;border-color:var(--teal)}.btn-teal:hover{background:#0b626d;color:#fff}
+.btn-outline-teal{color:var(--teal);border:1px solid var(--teal);background:#fff}.btn-outline-teal:hover{background:var(--teal);color:#fff}
+.feature-card{border-radius:12px;box-shadow:0 2px 8px rgba(29,51,73,.12);transition:transform .2s}.feature-card:hover{transform:translateY(-4px)}
+.card-link-teal{color:var(--teal);font-weight:700;text-decoration:none}
+.side-card{background:var(--soft);border-radius:14px}.side-title{color:var(--navy);font-weight:700;letter-spacing:.04em}
+.list-group-item{background:transparent}.list-group-item.active{background:var(--mint);color:var(--teal);border-color:transparent;font-weight:700}
+.page-title{color:var(--navy);font-weight:700}.article-img{max-width:100%;width:300px}
+.takeaway{background:var(--soft)}
+.breadcrumb a,main a:not(.btn):not(.list-group-item){color:var(--teal)}
+.site-footer{background:var(--navy);color:#fff}.site-footer a{color:#fff}
+@media (max-width:768px){.brand-name{font-size:1.15rem}.brand-tag{font-size:.8rem}.hero h1{font-size:1.9rem}.article-img{width:100%}.float-img{width:100%;height:220px}.page-title{font-size:1.6rem}.lead{font-size:1.05rem}}
